@@ -1,4 +1,4 @@
-# Maui Shell | ![License: LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
+# Maui Shell | [![License](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
 
 _Maui Shell is a convergent shell for desktops, tablets, and phones._
 
